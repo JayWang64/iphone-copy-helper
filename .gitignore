@@ -1,0 +1,6 @@
+# personal output, never commit
+*.csv
+*-log.txt
+skip-list.txt
+target copy path.txt
+HOW-TO-BACKUP-IPHONE.md
